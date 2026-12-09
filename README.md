@@ -13,6 +13,6 @@ xattr -dr com.apple.quarantine /Applications/bboxy450-term.app   # once: not yet
 
 | Cask | What it is |
 |---|---|
-| `bboxy450-term` | GPU terminal for running agent swarms |
+| `bboxy450-term` | bboxy450-singularity, a GPU terminal for coding-agent swarms |
 
-Builds come from [bboxy450-term-releases](https://github.com/bboxy450/bboxy450-term-releases), each signed with GPG key `9B07E849480C68328CA20684844ECC0587DE7AB0`.
+Builds come from [bboxy450-singularity-releases](https://github.com/bboxy450/bboxy450-singularity-releases), each signed with GPG key `9B07E849480C68328CA20684844ECC0587DE7AB0`.
