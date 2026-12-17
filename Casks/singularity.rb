@@ -1,6 +1,6 @@
 cask "singularity" do
-  version "0.3.2"
-  sha256 "a93c1c0e5862f3a9a2ee46e591562526b4e7f529edb6977caa43ef2a747a8401"
+  version "0.3.3"
+  sha256 "b65a3493f57e3fcea39a2804fc8a2bf9b7186c3f9a85d877bebf8fe26b7eada3"
 
   url "https://github.com/bboxy450/releases/releases/download/singularity-v#{version}/bboxy450-singularity-#{version}-macos-arm64.zip"
   name "Singularity"
@@ -11,11 +11,6 @@ cask "singularity" do
 
   app "Singularity.app"
   binary "#{appdir}/Singularity.app/Contents/MacOS/bboxy450-singularity"
-
-  caveats <<~EOS
-    Singularity is signed with an Apple Development certificate and has not been notarized.
-    Verify the download before allowing it in System Settings > Privacy & Security.
-  EOS
 
   zap trash: [
     "~/Library/Application Support/bboxy450-term",
