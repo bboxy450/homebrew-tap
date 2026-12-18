@@ -1,6 +1,6 @@
 cask "singularity" do
-  version "0.3.10"
-  sha256 "250a6408b7749766b3e2f0bee0164934dc60e723f90cddd7a84b06ff74a64680"
+  version "0.3.11"
+  sha256 "3301650ca9851bcfbbc8993f19414a8336d44c205724fd985ec866bb1eedd056"
 
   url "https://github.com/bboxy450/releases/releases/download/singularity-v#{version}/bboxy450-singularity-#{version}-macos-arm64.zip"
   name "Singularity"
