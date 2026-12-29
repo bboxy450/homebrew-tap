@@ -15,3 +15,5 @@ brew install --cask bboxy450/tap/singularity
 | `singularity` | Singularity, a GPU terminal for coding-agent swarms |
 
 Builds come from [releases](https://github.com/bboxy450/releases), each signed with GPG key `9B07E849480C68328CA20684844ECC0587DE7AB0`.
+
+Install Den with `brew install --cask bboxy450/tap/bboxy450-den`. Then run `bboxy450-den init` inside your project.
